@@ -1,0 +1,17 @@
+[submodule "bolds"]
+	path = bolds
+	url = https://github.com/alexfzj22/datalad-dcm-bolds.git
+	datalad-id = a8ccc9ba-eb8e-44af-9f72-57e1f5499115
+[submodule "dcm"]
+	path = dcm
+	url = https://github.com/alexfzj22/datalad-dcm-models.git
+	datalad-id = eb21c305-39d4-4845-bdff-0b503df82511
+[submodule "peb"]
+	path = peb
+	url = https://github.com/alexfzj22/datalad-dcm-peb.git
+	datalad-id = f2f79b3c-ad7e-454f-b5ee-f2a8b55d6588
+[submodule "openneuro"]
+	path = openneuro
+	url = https://github.com/OpenNeuroDatasets/ds002785.git
+	datalad-id = 01c9cffc-909b-11ea-bd7e-96273a5a93d7
+	datalad-url = https://github.com/OpenNeuroDatasets/ds002785.git

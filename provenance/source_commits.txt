@@ -1,0 +1,16 @@
+OpenNeuro DCM public release source revisions
+
+Original superdataset:
+189155aa47b3f7f5ef4a8edf8569238e2246f08e
+
+bolds:
+4fbf22d21fba9f2d16e2aedc1aa95b91a6b3ea55
+
+dcm:
+0bbbc3a94564b8e0369afacbdadbadb4c125c0e5
+
+peb:
+6ac286089b4eeaeec154a273361d9173fe0d3be6
+
+openneuro:
+7e9cc1bbc825b34ca315f37d4ed8a6d06686f842
