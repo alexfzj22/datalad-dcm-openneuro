@@ -1,0 +1,66 @@
+{
+  "title": "OpenNeuro DCM Pipeline End-to-End Reproduction",
+  "validation_date": "2026-11-26",
+  "status": "validated_after_peb_wrapper_corrections",
+  "dataset": {
+    "name": "AOMIC-PIOP1",
+    "openneuro_id": "ds002785",
+    "version": "2.0.0",
+    "participants": 20,
+    "volumes_per_participant": 480,
+    "regions": 6
+  },
+  "environment": {
+    "operating_system": "macOS",
+    "matlab": "R2022b",
+    "spm": "SPM12"
+  },
+  "validated_commits": {
+    "superdataset": "756f3fe",
+    "bolds": "7891f4987d91fa1ea2a7ac74637cdc110f41d6f2",
+    "dcm": "970d790621384f26319d5eb05902cd800a523bf3",
+    "peb": "6952d2b7e5d0f7a43db6f074d38b42e6a9857f20",
+    "openneuro": "7e9cc1bbc825b34ca315f37d4ed8a6d06686f842"
+  },
+  "numerical_validation": {
+    "bold_timeseries": {
+      "values_compared": 57600,
+      "max_absolute_difference": 0
+    },
+    "dcm_A_matrices": {
+      "values_compared": 720,
+      "max_absolute_difference": 0
+    },
+    "dcm_free_energy": {
+      "values_compared": 20,
+      "max_absolute_difference": 0
+    },
+    "peb_onegroup_bma": {
+      "values_compared": 36,
+      "max_absolute_difference": 0
+    },
+    "peb_intercept_bma": {
+      "values_compared": 36,
+      "max_absolute_difference": 0
+    },
+    "peb_age_bma": {
+      "values_compared": 36,
+      "max_absolute_difference": 0
+    },
+    "peb_sex_bma": {
+      "values_compared": 36,
+      "max_absolute_difference": 0
+    }
+  },
+  "peb_input_counts": {
+    "onegroup": 20,
+    "age_sex": 17
+  },
+  "execution_notes": [
+    "BOLD and DCM completed in the original full-workflow orchestration.",
+    "The initial PEB execution failed because the wrapper assumed Git-annex DCM inputs.",
+    "Both PEB wrappers were corrected and both analyses subsequently completed through datalad run.",
+    "The original orchestration did not complete its automatic final reporting."
+  ],
+  "report": "reports/REPRODUCTION_REPORT.md"
+}

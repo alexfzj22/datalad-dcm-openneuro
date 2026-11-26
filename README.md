@@ -2,7 +2,7 @@
 
 **A modular, provenance-aware workflow for resting-state spectral Dynamic Causal Modelling (spDCM) and group-level Parametric Empirical Bayes (PEB), using DataLad, git-annex, MATLAB and SPM12.**
 
-> **Release status (25 November 2026):** This repository is being prepared for public release. Its four GitHub repositories are initially private. The original 20-participant workflow was verified against **44/44 reference CSV matrices with a maximum absolute difference of zero**; the newly assembled, clean publication repository has independently passed a **one-participant BOLD/DCM pilot (2/2 exact matches)**. A full 20-participant execution from the clean publication repository and a fresh unauthenticated GitHub clone are **not yet reported as validated**.
+> **Release status (26 November 2026):** The complete 20-participant BOLD → spectral DCM → PEB workflow has been executed and numerically validated on macOS using MATLAB R2022b and SPM12. All 20 BOLD time series, 20 DCM connectivity matrices and free-energy values, and four group-level PEB BMA matrices reproduced their bundled references with a maximum absolute difference of zero. The initial orchestration required corrections to the two PEB wrappers, after which both PEB analyses completed successfully through separately recorded DataLad executions. See [the reproduction report](reports/REPRODUCTION_REPORT.md) for details.
 
 ## Overview and scientific motivation
 
@@ -129,7 +129,7 @@ To run all three modules for the 20 participants, starting from a clean publicat
 bash code/reproduce_openneuro.sh --from-scratch
 ```
 
-The full mode runs 20 BOLD extractions, 20 DCM inversions, one 20-subject PEB model and one 17-subject age/sex PEB model; it compares **44 numerical CSV matrices** with the bundled references. It is computationally more demanding, and a full run of the newly constructed publication repository remains to be verified.
+The full mode runs 20 BOLD extractions, 20 DCM inversions, one 20-subject PEB model and one 17-subject age/sex PEB model; it compares **44 numerical CSV matrices** with the bundled references. The complete workflow was also validated.
 
 The orchestrator expects clean working trees, creates new timestamped execution branches in the analysis modules, and uses `datalad run` with declared outputs. Re-running it in a previously used working tree is **not** equivalent to starting from a fresh baseline. Consult INSTALL.md before repeating an execution.
 
