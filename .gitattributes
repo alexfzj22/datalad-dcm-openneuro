@@ -1,3 +1,6 @@
 * annex.backend=MD5E
 **/.git* annex.largefiles=nothing
 * annex.largefiles=((mimeencoding=binary)and(largerthan=0))
+
+# Reproducibility reference files must be stored directly in Git.
+reference/** annex.largefiles=nothing
